@@ -51,7 +51,7 @@ Add your screenshots here, for example:
 
 ## What I learned
 
-Write 2 or 3 sentences here in your own words, for example what RAG is, what was hardest, and what you would improve next.
+In this project I learned how a Retrieval-Augmented Generation (RAG) system works from start to finish. I extracted text from a PDF with PyMuPDF, split it into overlapping chunks that keep their page numbers, and turned the chunks into embeddings with Sentence Transformers. I stored them in FAISS to search by meaning, then sent the best matches to Google Gemini so it answers only from the document and cites page numbers. I also learned that the app sends only the top 4 chunks, so it is good at specific questions but weaker at summarizing a whole document. Getting the Gemini API key and model working taught me to read error messages (401 for a bad key, 503 when the model is busy). Next I would add support for multiple PDFs, hybrid keyword search and conversation memory.
 
 ## Future improvements
 
